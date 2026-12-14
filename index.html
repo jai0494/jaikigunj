@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="hi" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>जयकांत संग गुंजन | शुभ विवाह</title>
+<meta name="description" content="चतुर्वेदी परिवार का स्नेहपूर्ण निमंत्रण। शुभ विवाह शनिवार, 30 जनवरी 2027।">
+<meta name="theme-color" content="#2a0d22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --kagaz:#f4e9e6; --kagaz-2:#ead9d6;
+  --syahi:#5c1a2e; --syahi-soft:#7d4553;
+  --rani:#c02a72; --sona:#b98a3c; --sona-light:#e7c98a;
+  --baingani:#2a0d22; --baingani-2:#3a1430;
+  --display:"Rozha One","Tiro Devanagari Hindi",Georgia,serif;
+  --body:"Tiro Devanagari Hindi",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html.locked,html.locked body{overflow:hidden;height:100%}
+body{margin:0;background:var(--baingani);color:var(--syahi);font-family:var(--body);
+  font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased;text-align:center}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+.page{max-width:560px;margin:0 auto;background:var(--kagaz);overflow:hidden;position:relative;box-shadow:0 0 80px rgba(0,0,0,.5)}
+:focus-visible{outline:3px solid var(--rani);outline-offset:3px;border-radius:6px}
+.dark :focus-visible,.gate :focus-visible{outline-color:var(--sona-light)}
+
+/* gate */
+.gate{position:fixed;inset:0;z-index:60;perspective:1600px;display:grid;place-items:center;overflow:hidden}
+.door{position:absolute;top:0;bottom:0;width:50.2%;
+  background:
+    radial-gradient(circle at 50% 50%,rgba(231,201,138,.20) 1.5px,transparent 2px) 0 0/22px 22px,
+    radial-gradient(circle at 50% 50%,rgba(231,201,138,.10) 1.5px,transparent 2px) 11px 11px/22px 22px,
+    linear-gradient(180deg,#4a1a3c,#2a0d22 70%);
+  transition:transform 1.5s cubic-bezier(.6,.05,.3,1);backface-visibility:hidden}
+.door::before{content:"";position:absolute;inset:18px 0 18px 18px;border:1.5px solid var(--sona);border-right:0;border-radius:120px 0 0 6px}
+.door.l{left:0;transform-origin:left center;border-right:2px solid var(--sona)}
+.door.r{right:0;transform-origin:right center;border-left:2px solid var(--sona)}
+.door.r::before{inset:18px 18px 18px 0;border:1.5px solid var(--sona);border-left:0;border-radius:0 120px 6px 0}
+.gate.open .door.l{transform:rotateY(-108deg)}
+.gate.open .door.r{transform:rotateY(108deg)}
+.seal{position:relative;z-index:2;width:min(78vw,310px);padding:26px 20px 24px;border-radius:160px 160px 18px 18px;
+  background:var(--kagaz);box-shadow:0 0 0 3px var(--kagaz),0 0 0 5px var(--sona),0 24px 60px rgba(0,0,0,.55);
+  transition:opacity .5s,transform .6s}
+.gate.open .seal{opacity:0;transform:scale(.85)}
+.seal img{width:74px;margin:0 auto 6px}
+.seal .k{font-size:15px;color:var(--syahi-soft)}
+.seal h2{font-family:var(--display);font-weight:400;font-size:32px;line-height:1.2;margin:6px 0 2px}
+.seal h2 em{display:block;font-style:normal;font-size:19px;color:var(--rani);margin:2px 0}
+.seal .d{font-size:16px;margin-bottom:16px}
+.open-btn{border:0;border-radius:999px;padding:12px 26px;background:var(--rani);color:#fff;font-size:18px;box-shadow:0 6px 18px rgba(192,42,114,.45)}
+.open-btn:hover{background:#d23a84}
+.seal small{display:block;margin-top:10px;font-size:13.5px;color:var(--syahi-soft)}
+@media (prefers-reduced-motion:no-preference){
+  .open-btn{animation:pulse 2.2s ease-in-out infinite}
+  @keyframes pulse{50%{box-shadow:0 6px 18px rgba(192,42,114,.45),0 0 0 10px rgba(192,42,114,0)}0%,100%{box-shadow:0 6px 18px rgba(192,42,114,.45),0 0 0 0 rgba(192,42,114,.45)}}
+}
+@media (prefers-reduced-motion:reduce){.door{transition:opacity .4s}.gate.open .door{transform:none;opacity:0}}
+
+/* petals */
+.petal{position:fixed;top:-30px;z-index:70;pointer-events:none;width:14px;height:18px;border-radius:80% 0 80% 0;animation:fall linear forwards}
+@keyframes fall{to{transform:translate3d(var(--dx),110vh,0) rotate(var(--rot));opacity:.85}}
+
+/* hero */
+.hero{position:relative;background:var(--kagaz-2)}
+.hero-art img{width:100%;-webkit-mask-image:linear-gradient(#000 62%,transparent 98%);mask-image:linear-gradient(#000 62%,transparent 98%)}
+.hero-top{position:absolute;inset:0 0 auto 0;padding:68px 16px 0;z-index:2;display:flex;justify-content:space-between;font-size:13.5px;opacity:.85}
+.hero-text{position:relative;margin-top:-64px;padding:0 22px 44px;z-index:2}
+.shubh{font-family:var(--display);font-size:52px;line-height:1.15;text-shadow:0 2px 0 rgba(255,255,255,.6)}
+.date-pill{display:inline-block;margin:12px 0 24px;padding:5px 20px;border:1.5px solid var(--syahi);border-radius:999px;font-size:17px;background:rgba(244,233,230,.7)}
+.naam{font-family:var(--display);font-weight:400;font-size:42px;line-height:1.2}
+.sang{display:flex;align-items:center;justify-content:center;gap:14px;margin:8px 0;font-family:var(--display);font-size:22px;color:var(--rani)}
+.sang::before,.sang::after{content:"";height:1.5px;width:64px;background:linear-gradient(90deg,transparent,var(--sona))}
+.sang::after{transform:scaleX(-1)}
+.hero-family{margin-top:24px;font-size:17px;color:var(--syahi-soft)}
+.hero-family b{display:block;font-family:var(--display);font-weight:400;font-size:26px;color:var(--syahi);line-height:1.3}
+@media (prefers-reduced-motion:no-preference){
+  .opened .hero-art img{animation:artIn 1.8s ease-out both}
+  .opened .hero-text>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  .opened .hero-text>*:nth-child(1){animation-delay:.7s}
+  .opened .hero-text>*:nth-child(2){animation-delay:.85s}
+  .opened .hero-text>*:nth-child(3){animation-delay:1s}
+  .opened .hero-text>*:nth-child(4){animation-delay:1.2s}
+  .opened .hero-text>*:nth-child(5){animation-delay:1.35s}
+  .opened .hero-text>*:nth-child(6){animation-delay:1.5s}
+  @keyframes artIn{from{transform:scale(1.08)}to{transform:none}}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+}
+
+/* ticker */
+.patti{background:var(--rani);color:#fff5e6;overflow:hidden;white-space:nowrap;font-family:var(--display);font-size:19px;padding:7px 0;border-block:3px double var(--sona-light)}
+.patti span{display:inline-block;padding-right:2.2em}
+@media (prefers-reduced-motion:no-preference){
+  .patti div{display:inline-block;animation:slide 28s linear infinite}
+  @keyframes slide{to{transform:translateX(-50%)}}
+}
+
+/* shared */
+section{padding:56px 24px;scroll-margin-top:64px}
+.sec-title{font-family:var(--display);font-weight:400;font-size:33px;line-height:1.25}
+.sec-title::after{content:"";display:block;width:120px;height:10px;margin:10px auto 24px;
+  background:
+    radial-gradient(circle,var(--sona) 3px,transparent 3.5px) center/14px 10px no-repeat,
+    linear-gradient(var(--sona),var(--sona)) left center/46px 1.5px no-repeat,
+    linear-gradient(var(--sona),var(--sona)) right center/46px 1.5px no-repeat}
+.dark{color:#f3dfd2}
+.dark .sec-title{color:var(--sona-light)}
+.hint{font-size:15px;color:var(--syahi-soft)}
+.dark .hint{color:#dcbfc4}
+.btn{display:inline-block;padding:10px 24px;border-radius:999px;text-decoration:none;border:0;background:var(--sona-light);color:var(--baingani);font-size:17px}
+.btn:hover{background:#f5dca6}
+
+/* invitation */
+.jai{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 18px;font-size:15px;margin-bottom:16px}
+.ganesh{width:84px;margin:0 auto 10px}
+.shlok{font-size:16.5px;color:var(--syahi-soft);line-height:1.75}
+.lead{margin-top:26px;font-size:17px}
+.mata-pita{font-size:21px;line-height:1.5;margin:6px 0}
+.big-name{font-family:var(--display);font-size:38px;line-height:1.25;margin-top:8px}
+.vansh{font-size:16px;line-height:1.65;color:var(--syahi-soft);margin-top:6px}
+.vansh strong{font-weight:400;color:var(--syahi)}
+.var-vadhu{display:grid;grid-template-columns:62px 1fr 62px;align-items:center;gap:6px;margin:10px auto;max-width:330px}
+.var-vadhu img{width:62px;opacity:.9}
+.var-vadhu .sang::before,.var-vadhu .sang::after{width:36px}
+.utsav{font-family:var(--display);font-size:29px;color:var(--rani);margin:20px 0 8px;line-height:1.3}
+
+/* couple */
+.jodi{background:radial-gradient(120% 60% at 50% 0%,#5a1f47 0%,transparent 70%),var(--baingani);padding-top:64px}
+.jharokha{width:min(86%,400px);margin:0 auto;padding:7px;border:0;display:block;
+  background:linear-gradient(160deg,#f1d9a0,#a8772c 45%,#f1d9a0 70%,#8d5f1e);clip-path:url(#mehrab)}
+.jharokha-in{display:block;padding:5px;background:var(--baingani);clip-path:url(#mehrab)}
+.jharokha img{width:100%;aspect-ratio:3/4.3;object-fit:cover;object-position:50% 30%;clip-path:url(#mehrab);transition:transform .5s}
+.jharokha:active img{transform:scale(1.04)}
+.jodi-cap{margin-top:20px;font-family:var(--display);font-size:25px;color:#fbe9d7;line-height:1.3}
+.bless{margin-top:14px;background:transparent;border:1.5px solid var(--sona-light);color:var(--sona-light);border-radius:999px;padding:9px 22px;font-size:17px}
+.bless:hover{background:rgba(231,201,138,.12)}
+.bless-note{min-height:1.6em;margin-top:8px;font-size:15.5px;color:#dcbfc4}
+.ginti{display:flex;justify-content:center;gap:8px;margin-top:22px}
+.ginti div{min-width:70px;padding:10px 4px 8px;border:1px solid rgba(231,201,138,.45);border-radius:36px 36px 8px 8px;background:rgba(255,255,255,.04)}
+.ginti b{display:block;font-family:var(--display);font-weight:400;font-size:30px;line-height:1.1;color:var(--sona-light);font-variant-numeric:tabular-nums}
+.ginti span{font-size:14px;color:#dcbfc4}
+.ginti-note{margin-top:12px;font-size:16px;color:#dcbfc4}
+
+/* portraits */
+.parichay{background:var(--kagaz-2)}
+.do{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.chitra{padding:5px;border-radius:160px 160px 12px 12px;background:linear-gradient(160deg,#f1d9a0,#a8772c 45%,#f1d9a0 70%,#8d5f1e)}
+.chitra img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:156px 156px 8px 8px;border:3px solid var(--kagaz-2)}
+.do h3{font-family:var(--display);font-weight:400;font-size:24px;line-height:1.25;margin-top:12px}
+.do p{font-size:15.5px;color:var(--syahi-soft);line-height:1.5}
+
+/* events */
+.karyakram{padding-left:0;padding-right:0}
+.karyakram .hint{margin:-10px 24px 16px}
+.rail{display:flex;flex-direction:column;gap:22px;overflow:visible;padding:20px 24px 16px;scroll-snap-type:none}
+.rail::-webkit-scrollbar{display:none}
+.karyakram .rail{display:flex!important;flex-direction:column!important;align-items:stretch!important;overflow:visible!important;height:auto!important}
+.karyakram .card{display:block!important;flex:none!important;width:calc(100% - 24px)!important;max-width:620px!important;height:340px!important;margin:0 auto!important}
+.karyakram .card-in{position:absolute!important;inset:0!important}
+.karyakram .face.front,.karyakram .face.back{display:flex!important;visibility:visible!important}
+.card{flex:0 0 auto;width:100%;height:340px;scroll-snap-align:none;perspective:1200px;position:relative}
+.card-in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,.8,.3,1)}
+.card.flipped .card-in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:120px 120px 14px 14px;
+  padding:34px 22px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.front{background:#fff8f4;border:1.5px solid var(--sona);box-shadow:0 10px 24px rgba(92,26,46,.12)}
+.back{background:var(--baingani-2);color:#f3dfd2;border:1.5px solid var(--sona-light);transform:rotateY(180deg)}
+.card.next .front{box-shadow:0 0 0 3px var(--rani),0 10px 24px rgba(92,26,46,.18)}
+.badge{position:absolute;top:-13px;z-index:2;left:50%;transform:translateX(-50%);background:var(--rani);color:#fff;font-size:13.5px;padding:1px 12px;border-radius:999px;white-space:nowrap}
+.kram{font-size:14.5px;color:var(--syahi-soft)}
+.front h3{font-family:var(--display);font-weight:400;font-size:26px;line-height:1.2;margin:6px 0 10px}
+.front .kab{font-size:17px}
+.front .samay{font-size:19px;color:var(--rani);margin-top:2px}
+.front .kahan{font-size:15px;color:var(--syahi-soft);margin-top:6px;line-height:1.4}
+.flip{margin-top:auto;border:0;background:transparent;font-size:15.5px;text-decoration:underline;text-underline-offset:3px;color:var(--syahi-soft);padding:8px}
+.back h3{font-family:var(--display);font-weight:400;font-size:22px;color:var(--sona-light);line-height:1.25;margin-bottom:10px}
+.back p{font-size:16.5px;line-height:1.55}
+.back .btn{margin-top:14px;font-size:15.5px;padding:8px 18px}
+.back .flip{color:#dcbfc4}
+.rail-nav{display:none}
+.rail-nav button{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--sona);background:transparent;font-size:20px;line-height:1}
+.rail-nav button:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:7px}
+.dots i{width:8px;height:8px;transform:rotate(45deg);background:rgba(185,138,60,.35);transition:background .2s}
+.dots i.on{background:var(--rani)}
+.palki{width:min(70%,300px);margin:26px auto 0;opacity:.92}
+@media (prefers-reduced-motion:reduce){.card-in{transition:none}}
+
+/* venues */
+.sthal{background:var(--baingani-2)}
+.tabs{display:flex;border:1px solid rgba(231,201,138,.5);border-radius:999px;padding:4px;margin-bottom:18px}
+.tabs button{flex:1;border:0;background:transparent;border-radius:999px;padding:9px 6px;font-size:16.5px;color:#ecd3cf}
+.tabs button[aria-selected=true]{background:var(--sona-light);color:var(--baingani)}
+.jagah{border:1px solid rgba(231,201,138,.5);border-radius:14px;padding:26px 20px 24px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,0))}
+.jagah[hidden]{display:none}
+.jagah .kis{font-size:15.5px;color:#dcbfc4}
+.jagah h3{font-family:var(--display);font-weight:400;font-size:27px;line-height:1.3;color:#fff3e0;margin:4px 0}
+.jagah p{font-size:16.5px;color:#ecd3cf}
+.jagah .btn{margin-top:16px}
+.barat{font-size:16.5px;line-height:1.7;color:#ecd3cf;margin-top:22px;padding-top:20px;border-top:1px solid rgba(231,201,138,.35)}
+.barat b{font-weight:400;color:var(--sona-light)}
+
+/* family */
+.apne{background:var(--kagaz)}
+.apne .hint{margin:-10px 0 22px}
+.group{margin-top:22px;padding:20px 16px 18px;border:1.5px solid var(--sona);border-radius:16px;background:var(--kagaz-2)}
+.group:first-of-type{margin-top:0}
+.group h3{font-family:var(--display);font-weight:400;font-size:23px;line-height:1.25;color:var(--rani);margin-bottom:8px}
+.group p{font-size:16.5px;line-height:1.8;color:var(--syahi)}
+
+/* RSVP */
+.uttar{background:var(--baingani)}
+.uttar>p{font-size:16.5px;color:#dcbfc4;margin-bottom:22px}
+form{text-align:left;display:grid;gap:18px}
+label,legend{font-size:16px;color:var(--sona-light);display:block;margin-bottom:6px;padding:0}
+fieldset{border:0;padding:0;margin:0}
+input[type=text],textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(231,201,138,.5);background:rgba(255,255,255,.07);color:#fff6ea;font:inherit;font-size:17px}
+textarea{min-height:84px;resize:vertical}
+.chun{display:flex;flex-direction:column;gap:8px}
+.chun label{display:flex;gap:10px;align-items:flex-start;margin:0;color:#f3dfd2;font-size:16.5px;line-height:1.45;padding:10px 12px;border:1px solid rgba(231,201,138,.3);border-radius:10px;cursor:pointer}
+.chun input{accent-color:var(--rani);width:19px;height:19px;margin-top:3px;flex:none}
+.chun label:has(input:checked){border-color:var(--sona-light);background:rgba(231,201,138,.1)}
+.stepper{display:flex;align-items:center;gap:16px}
+.stepper button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--sona-light);background:transparent;color:var(--sona-light);font-size:24px;line-height:1}
+.stepper output{font-family:var(--display);font-size:30px;color:#fff6ea;min-width:1.6em;text-align:center}
+.stepper span{font-size:16px;color:#dcbfc4}
+#yes-only{display:grid;gap:18px}
+.galti{color:#ffb3b3;font-size:15px;text-align:center}
+.galti:empty{display:none}
+.bhejo{text-align:center}
+.bhejo .btn{font-size:19px;padding:13px 30px;background:#2fae5e;color:#fff}
+.bhejo .btn:hover{background:#38c26b}
+.bhejo small{display:block;margin-top:12px;font-size:14.5px;color:#dcbfc4;line-height:1.5}
+
+/* footer */
+footer{background:var(--kagaz);padding:44px 24px 40px}
+footer .ganesh{width:56px}
+footer h2{font-family:var(--display);font-weight:400;font-size:24px;line-height:1.5}
+footer p{font-size:16.5px;color:var(--syahi-soft)}
+footer .fon{margin-top:10px;font-size:18px;color:var(--syahi);line-height:1.9}
+footer .fon a{text-decoration:none;border-bottom:1px solid var(--sona);white-space:nowrap}
+footer .vinati{margin-top:22px;font-size:15.5px}
+
+/* top bar */
+.bar{position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:2px;
+  width:min(calc(100% - 20px),520px);padding:5px;border-radius:999px;background:rgba(42,13,34,.94);
+  border:1px solid rgba(231,201,138,.55);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.bar a{flex:1 1 auto;text-decoration:none;color:#ecd3cf;font-size:14.5px;padding:8px 9px;border-radius:999px;white-space:nowrap}
+.bar a.on{background:var(--sona-light);color:var(--baingani)}
+.music{flex:none;width:42px;height:42px;border-radius:50%;border:0;background:var(--rani);color:#fff;display:grid;place-items:center;margin-left:4px}
+.music svg{width:20px;height:20px;fill:currentColor}
+.music .bars{display:none;gap:2px;align-items:flex-end;height:16px}
+.music .bars i{width:3px;background:#fff;border-radius:1px;height:6px}
+.music.on svg{display:none}.music.on .bars{display:flex}
+@media (prefers-reduced-motion:no-preference){
+  .music.on .bars i{animation:eq .9s ease-in-out infinite}
+  .music.on .bars i:nth-child(2){animation-delay:.2s}.music.on .bars i:nth-child(3){animation-delay:.45s}
+  @keyframes eq{50%{height:16px}}
+}
+html.locked .bar{display:none}
+
+/* lightbox (kept for optional photos) */
+.box{position:fixed;inset:0;z-index:80;background:rgba(20,5,16,.95);display:none;align-items:center;justify-content:center;flex-direction:column}
+.box.show{display:flex}
+
+@media (max-width:380px){
+  body{font-size:17px}
+  .shubh{font-size:45px}.naam{font-size:36px}.big-name{font-size:32px}
+  section{padding:48px 18px}.karyakram{padding-left:0;padding-right:0}
+  .ginti div{min-width:62px}.ginti b{font-size:26px}
+  .bar a{font-size:13.5px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <clipPath id="mehrab" clipPathUnits="objectBoundingBox">
+    <path d="M0,1 L0,.30 Q0,.235 .065,.225 Q.06,.15 .16,.145 Q.165,.075 .29,.075 Q.33,.02 .5,0 Q.67,.02 .71,.075 Q.835,.075 .84,.145 Q.94,.15 .935,.225 Q1,.235 1,.30 L1,1 Z"/>
+  </clipPath>
+</defs></svg>
+
+<!-- opening cover -->
+<div class="gate" id="gate">
+  <div class="door l"></div><div class="door r"></div>
+  <div class="seal">
+    <img src="assets/ganesh.png" alt="श्री गणेश">
+    <p class="k">आप सादर आमंत्रित हैं</p>
+    <h2>जयकांत <em>संग</em> गुंजन</h2>
+    <p class="d">शनिवार, 30 जनवरी 2027</p>
+    <button class="open-btn" id="open">निमंत्रण खोलिए</button>
+    <small>संगीत के साथ खुलेगा। आप जब चाहें बंद कर सकते हैं।</small>
+  </div>
+</div>
+
+<div class="page" id="top">
+
+  <header class="hero">
+    <div class="hero-top" aria-hidden="true"><span>॥ श्री राधा मदन मोहन जी ॥</span><span>॥ श्री गणेशाय नमः ॥</span></div>
+    <div class="hero-art"><img src="assets/baraat-mahal.jpg" width="1000" height="1329" alt="बारात का चित्र"></div>
+    <div class="hero-text">
+      <p class="shubh">शुभ विवाह</p>
+      <p class="date-pill">शनिवार, 30 जनवरी 2027</p>
+      <h1 class="naam">जयकांत</h1>
+      <p class="sang">संग</p>
+      <p class="naam">गुंजन</p>
+      <p class="hero-family"><b>चतुर्वेदी परिवार</b>का स्नेहपूर्ण निमंत्रण</p>
+    </div>
+  </header>
+
+  <div class="patti" aria-hidden="true"><div>
+    <span>मंगल परिणय</span><span>❋</span><span>पधारिए</span><span>❋</span><span>शुभ विवाह</span><span>❋</span><span>जयकांत संग गुंजन</span><span>❋</span>
+    <span>मंगल परिणय</span><span>❋</span><span>पधारिए</span><span>❋</span><span>शुभ विवाह</span><span>❋</span><span>जयकांत संग गुंजन</span><span>❋</span>
+  </div></div>
+
+  <section id="invite">
+    <p class="jai"><span>॥ श्री गणेशाय नमः ॥</span></p>
+    <img class="ganesh" src="assets/ganesh.png" alt="श्री गणेश">
+    <p class="shlok">विघ्न हरण मंगल करण, गणनायक गणराज।<br>प्रथम निमंत्रण आपको, सकल सुधारो काज॥</p>
+    <p class="shlok" style="margin-top:14px">ॐ वक्रतुंड महाकाय सूर्यकोटिसमप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+
+    <p class="lead">भगवान श्री राधा मदन मोहन जी के आशीर्वाद एवं<br>ब्रह्मलीन परम श्रद्धेय</p>
+    <p class="mata-pita">श्रीमती रसीला एवं<br>श्री केदारलाल चतुर्वेदी</p>
+    <p>की असीम अनुकम्पा से उनके सुपौत्र</p>
+
+    <p class="big-name">चि. जयकांत</p>
+    <p class="vansh">प्रपौत्र <strong>स्व. सलोनी – रघुवर दयाल जी चतुर्वेदी</strong><br>सुपुत्र <strong>श्रीमती भारती एवं श्री गिरधारी चतुर्वेदी</strong></p>
+    <div class="var-vadhu">
+      <img src="assets/vadhu-rekha.png" alt="">
+      <p class="sang">संग</p>
+      <img src="assets/var-rekha.png" alt="">
+    </div>
+    <p class="big-name">सौ.कां. गुंजन</p>
+    <p class="vansh">सुपौत्री <strong>स्व. आनन्द कुंवर – स्व. हरिशंकर चौबे</strong><br>सुपुत्री <strong>श्रीमती लता – श्री किशोर चौबे</strong><br>निवासी – बालापुर, महाराष्ट्र</p>
+
+    <p>के</p>
+    <p class="utsav">॥ मंगल परिणय ॥</p>
+    <p>की सुमधुर वेला पर आप सादर आमंत्रित हैं। कृपया पधारकर वर-वधू को अपना स्नेही आशीर्वाद प्रदान कर हमें अनुग्रहित करें।</p>
+  </section>
+
+  <!-- <section class="jodi dark" id="couple">
+    <button class="jharokha" id="photo" aria-label="वर-वधू पर फूल बरसाइए"><span class="jharokha-in">
+      <img src="assets/jodi.jpeg" width="853" height="1280" alt="जयकांत और गुंजन">
+    </span></button>
+    <p class="jodi-cap">जयकांत संग गुंजन</p>
+    <button class="bless" id="bless">आशीर्वाद के फूल बरसाइए</button>
+    <p class="bless-note" id="bless-note" aria-live="polite"></p>
+    <div class="ginti" id="ginti" role="timer">
+      <div><b id="g-d">–</b><span>दिन</span></div>
+      <div><b id="g-h">–</b><span>घंटे</span></div>
+      <div><b id="g-m">–</b><span>मिनट</span></div>
+      <div><b id="g-s">–</b><span>सेकंड</span></div>
+    </div>
+    <p class="ginti-note" id="ginti-note">विवाह में शेष समय</p>
+  </section> -->
+
+  <section class="parichay">
+    <h2 class="sec-title">वर और वधू</h2>
+    <div class="do">
+      <div>
+        <div class="chitra">
+          <!-- <img src="assets/var.jpeg" width="600" height="800" alt="जयकांत"> -->
+        </div>
+        <h3>जयकांत</h3>
+        <p>सुपुत्र श्रीमती भारती एवं श्री गिरधारी चतुर्वेदी, जयपुर</p>
+      </div>
+      <div>
+        <div class="chitra">
+          <!-- <img src="assets/vadhu.jpeg" width="600" height="800" alt="गुंजन"> -->
+        </div>
+        <h3>गुंजन</h3>
+        <p>सुपुत्री श्रीमती लता एवं श्री किशोर चौबे, बालापुर (महाराष्ट्र)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="karyakram" id="events">
+    <h2 class="sec-title">वैवाहिक कार्यक्रम</h2>
+    <p class="hint">सभी वैवाहिक कार्यक्रम क्रम से नीचे दिए गए हैं। किसी रस्म के बारे में जानने के लिए कार्ड को छूइए।</p>
+    <div class="rail" id="rail" tabindex="0" aria-label="कार्यक्रम">
+<div class="card"><div class="card-in"><div class="face front"><span class="badge">अगला कार्यक्रम</span><p class="kram">1 / 7</p><h3>गणपति स्थापना</h3><p class="kab">बुधवार, 27 जनवरी</p><p class="samay">प्रातः 8.15 बजे</p><p class="kahan">निवास स्थान</p></div><div class="face back" aria-hidden="true"><h3>गणपति स्थापना</h3><p>सबसे पहले श्री गणेश जी की स्थापना होती है, ताकि सभी मांगलिक कार्य निर्विघ्न संपन्न हों।</p><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%97%E0%A4%A3%E0%A4%AA%E0%A4%A4%E0%A4%BF%20%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%AA%E0%A4%A8%E0%A4%BE%20%7C%20%E0%A4%9C%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A4%20%E0%A4%B8%E0%A4%82%E0%A4%97%20%E0%A4%97%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%A8%2C%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9&dates=20270127T081500/20270127T101500&ctz=Asia/Kolkata" target="_blank" rel="noopener" tabindex="-1">कैलेंडर में जोड़ें</a><button class="flip" type="button" tabindex="-1">वापस</button></div></div></div>
+<div class="card"><div class="card-in"><div class="face front"><p class="kram">2 / 7</p><h3>भात एवं यज्ञोपवीत संस्कार</h3><p class="kab">शुक्रवार, 29 जनवरी</p><p class="samay">दोपहर 12.15 बजे से</p><p class="kahan">अस्थाई आवास, होटल जयपुर अशोक</p></div><div class="face back" aria-hidden="true"><h3>भात एवं यज्ञोपवीत संस्कार</h3><p>भात की रस्म और यज्ञोपवीत संस्कार के साथ विवाह की मांगलिक रस्में आगे बढ़ती हैं।</p><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%AD%E0%A4%BE%E0%A4%A4%20%E0%A4%8F%E0%A4%B5%E0%A4%82%20%E0%A4%AF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A5%8B%E0%A4%AA%E0%A4%B5%E0%A5%80%E0%A4%A4%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20%7C%20%E0%A4%9C%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A4%20%E0%A4%B8%E0%A4%82%E0%A4%97%20%E0%A4%97%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%A8%2C%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9&dates=20270129T121500/20270129T161500&ctz=Asia/Kolkata&location=%E0%A4%B9%E0%A5%8B%E0%A4%9F%E0%A4%B2%20%E0%A4%9C%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%20%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%2C%20%E0%A4%95%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%AA%E0%A4%BE%E0%A4%B8%2C%20%E0%A4%AC%E0%A4%A8%E0%A5%80%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%2C%20%E0%A4%9C%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0" target="_blank" rel="noopener" tabindex="-1">कैलेंडर में जोड़ें</a><button class="flip" type="button" tabindex="-1">वापस</button></div></div></div>
+<div class="card"><div class="card-in"><div class="face front"><p class="kram">3 / 7</p><h3>निकासी</h3><p class="kab">शुक्रवार, 29 जनवरी</p><p class="samay">सायं 5.15 बजे</p><p class="kahan">अस्थाई आवास, होटल जयपुर अशोक</p></div><div class="face back" aria-hidden="true"><h3>निकासी</h3><p>वर निकासी की रस्म के साथ परिवार और स्नेहीजन उसे विवाह के लिए विदा करते हैं।</p><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%A8%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8%E0%A5%80%20%7C%20%E0%A4%9C%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A4%20%E0%A4%B8%E0%A4%82%E0%A4%97%20%E0%A4%97%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%A8%2C%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9&dates=20270129T171500/20270129T191500&ctz=Asia/Kolkata&location=%E0%A4%B9%E0%A5%8B%E0%A4%9F%E0%A4%B2%20%E0%A4%9C%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%20%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%2C%20%E0%A4%95%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%AA%E0%A4%BE%E0%A4%B8%2C%20%E0%A4%AC%E0%A4%A8%E0%A5%80%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%2C%20%E0%A4%9C%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0" target="_blank" rel="noopener" tabindex="-1">कैलेंडर में जोड़ें</a><button class="flip" type="button" tabindex="-1">वापस</button></div></div></div>
+<div class="card"><div class="card-in"><div class="face front"><p class="kram">4 / 7</p><h3>बारात प्रस्थान</h3><p class="kab">शनिवार, 30 जनवरी</p><p class="samay">प्रातः 7.15 बजे</p><p class="kahan">अस्थाई आवास से कोटा के लिए</p></div><div class="face back" aria-hidden="true"><h3>बारात प्रस्थान</h3><p>बारात अस्थाई आवास से पण्डित आशाधर बघेरवाल मांगलिक भवन, खड़े गणेश जी रोड, विनोबा भावे नगर, कोटा के लिए प्रस्थान करेगी।</p><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%A4%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8%20%7C%20%E0%A4%9C%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A4%20%E0%A4%B8%E0%A4%82%E0%A4%97%20%E0%A4%97%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%A8%2C%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9&dates=20270130T071500/20270130T101500&ctz=Asia/Kolkata&location=%E0%A4%B9%E0%A5%8B%E0%A4%9F%E0%A4%B2%20%E0%A4%9C%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%20%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%2C%20%E0%A4%95%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%AA%E0%A4%BE%E0%A4%B8%2C%20%E0%A4%AC%E0%A4%A8%E0%A5%80%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%2C%20%E0%A4%9C%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0" target="_blank" rel="noopener" tabindex="-1">कैलेंडर में जोड़ें</a><button class="flip" type="button" tabindex="-1">वापस</button></div></div></div>
+<div class="card"><div class="card-in"><div class="face front"><p class="kram">5 / 7</p><h3>पाणिग्रहण संस्कार</h3><p class="kab">शनिवार, 30 जनवरी</p><p class="samay">मध्य रात्रि</p><p class="kahan">पण्डित आशाधर बघेरवाल मांगलिक भवन, कोटा</p></div><div class="face back" aria-hidden="true"><h3>पाणिग्रहण संस्कार</h3><p>शुभ लग्न में पवित्र अग्नि के साक्ष्य में पाणिग्रहण संस्कार संपन्न होगा।</p><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%AA%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20%7C%20%E0%A4%9C%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A4%20%E0%A4%B8%E0%A4%82%E0%A4%97%20%E0%A4%97%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%A8%2C%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9&dates=20270130T230000/20270130T235900&ctz=Asia/Kolkata&location=%E0%A4%AA%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%BF%E0%A4%A4%20%E0%A4%86%E0%A4%B6%E0%A4%BE%E0%A4%A7%E0%A4%B0%20%E0%A4%AC%E0%A4%98%E0%A5%87%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%B2%20%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%97%E0%A4%B2%E0%A4%BF%E0%A4%95%20%E0%A4%AD%E0%A4%B5%E0%A4%A8%2C%20%E0%A4%96%E0%A4%A1%E0%A4%BC%E0%A5%87%20%E0%A4%97%E0%A4%A3%E0%A5%87%E0%A4%B6%20%E0%A4%9C%E0%A5%80%20%E0%A4%B0%E0%A5%8B%E0%A4%A1%2C%20%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A5%8B%E0%A4%AC%E0%A4%BE%20%E0%A4%AD%E0%A4%BE%E0%A4%B5%E0%A5%87%20%E0%A4%A8%E0%A4%97%E0%A4%B0%2C%20%E0%A4%95%E0%A5%8B%E0%A4%9F%E0%A4%BE" target="_blank" rel="noopener" tabindex="-1">कैलेंडर में जोड़ें</a><button class="flip" type="button" tabindex="-1">वापस</button></div></div></div>
+<div class="card"><div class="card-in"><div class="face front"><p class="kram">6 / 7</p><h3>महिला संगीत</h3><p class="kab">सोमवार, 1 फरवरी</p><p class="samay">सायं 4 बजे से</p><p class="kahan">अस्थाई आवास, होटल जयपुर अशोक</p></div><div class="face back" aria-hidden="true"><h3>महिला संगीत</h3><p>परिवार की महिलाओं के गीतों और नृत्य से सजी एक मधुर शाम।</p><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%20%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4%20%7C%20%E0%A4%9C%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A4%20%E0%A4%B8%E0%A4%82%E0%A4%97%20%E0%A4%97%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%A8%2C%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9&dates=20270201T160000/20270201T190000&ctz=Asia/Kolkata&location=%E0%A4%B9%E0%A5%8B%E0%A4%9F%E0%A4%B2%20%E0%A4%9C%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%20%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%2C%20%E0%A4%95%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%AA%E0%A4%BE%E0%A4%B8%2C%20%E0%A4%AC%E0%A4%A8%E0%A5%80%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%2C%20%E0%A4%9C%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0" target="_blank" rel="noopener" tabindex="-1">कैलेंडर में जोड़ें</a><button class="flip" type="button" tabindex="-1">वापस</button></div></div></div>
+<div class="card"><div class="card-in"><div class="face front"><p class="kram">7 / 7</p><h3>आशीर्वाद समारोह</h3><p class="kab">सोमवार, 1 फरवरी</p><p class="samay">रात्रि 7 बजे से</p><p class="kahan">होटल जयपुर अशोक, कलेक्ट्री के पास, बनीपार्क, जयपुर</p></div><div class="face back" aria-hidden="true"><h3>आशीर्वाद समारोह</h3><p>नव-दंपति को आशीर्वाद देने और स्नेहभोज के लिए अवश्य पधारिए।</p><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%86%E0%A4%B6%E0%A5%80%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A6%20%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%B9%20%7C%20%E0%A4%9C%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A4%20%E0%A4%B8%E0%A4%82%E0%A4%97%20%E0%A4%97%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%A8%2C%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9&dates=20270201T190000/20270201T230000&ctz=Asia/Kolkata&location=%E0%A4%B9%E0%A5%8B%E0%A4%9F%E0%A4%B2%20%E0%A4%9C%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%20%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%2C%20%E0%A4%95%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%AA%E0%A4%BE%E0%A4%B8%2C%20%E0%A4%AC%E0%A4%A8%E0%A5%80%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%2C%20%E0%A4%9C%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0" target="_blank" rel="noopener" tabindex="-1">कैलेंडर में जोड़ें</a><button class="flip" type="button" tabindex="-1">वापस</button></div></div></div>
+    </div>
+    <div class="rail-nav">
+      <button id="prev" aria-label="पिछला कार्यक्रम" disabled>‹</button>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+      <button id="nextb" aria-label="अगला कार्यक्रम">›</button>
+    </div>
+    <img class="palki" src="assets/palki.png" alt="पालकी, घोड़ी और शहनाई के साथ बारात का रेखाचित्र">
+  </section>
+
+  <section class="sthal dark" id="venues">
+    <h2 class="sec-title">समारोह स्थल</h2>
+    
+    <div class="jagah" id="v1" aria-labelledby="t1" style="margin-bottom: 10px;">
+      <p class="kis">पाणिग्रहण संस्कार स्थल, 30 जनवरी</p>
+      <h3>पण्डित आशाधर बघेरवाल मांगलिक भवन</h3>
+      <p>खड़े गणेश जी रोड, विनोबा भावे नगर, कोटा</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Pandit+Ashadhar+Baghervaal+Mangalik+Bhawan+Khade+Ganesh+Ji+Road+Vinoba+Bhave+Nagar+Kota" target="_blank" rel="noopener">नक्शे में देखें</a>
+    </div>
+    <div class="jagah" id="v2" aria-labelledby="t2">
+      <p class="kis">अस्थाई आवास, महिला संगीत एवं आशीर्वाद समारोह</p>
+      <h3>होटल जयपुर अशोक</h3>
+      <p>कलेक्ट्री के पास, बनीपार्क, जयपुर</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Hotel+Jaipur+Ashok+Bani+Park+Jaipur" target="_blank" rel="noopener">नक्शे में देखें</a>
+    </div>
+    <p class="barat">बारात <b>शनिवार, 30 जनवरी 2027 को प्रातः 7.15 बजे</b> अस्थाई आवास (होटल जयपुर अशोक) से <b>पण्डित आशाधर बघेरवाल मांगलिक भवन, कोटा</b> के लिए प्रस्थान करेगी।</p>
+  </section>
+
+  <section class="apne" id="family">
+    <h2 class="sec-title">परिवारजन</h2>
+    <p class="hint">आपके स्नेह की प्रतीक्षा में</p>
+
+    <div class="group">
+      <h3>उत्तराकांक्षी</h3>
+      <p>गोविन्द – इंद्रा<br>डा. आशुतोष – डा. आद्या</p>
+    </div>
+    <div class="group">
+      <h3>विनीत</h3>
+      <p>प्रेरणा – रजत जी · गार्गी – ऋषभ जी<br>पंकज – चारु · गोपाल – अनीता<br>विवेक – मुक्ता · भानु – सिमरन<br>लव, गौरांग, अशिका, मंजरी</p>
+    </div>
+    <div class="group">
+      <h3>विशेष आग्रह</h3>
+      <p>श्रीमती शांति जी · प्रमिला – अशोक जी<br>उषा – दिनेश जी · गिरीश गुड्डी जी<br>मिथलेश – सुनील जी · मुनीन्द्र – उमा जी<br>इंद्रा – राजेन्द्र जी · शैल – राजेन्द्र जी<br>शोभा – गोपाल जी · बोस्की – पंकज जी<br>प्रियंका – अनुज जी</p>
+    </div>
+    <div class="group">
+      <h3>दर्शनाभिलाषी</h3>
+      <p>डा. हरिचरण, रामजीलाल, रूप किशोर, डा. श्याम, जुगल किशोर, पुष्पेंद्र, यशुमति – प्रेमकुमार, कमल – कृष्णा, मुरारी – माला, सुशील – नीलम, राधे – ममता, महेश – कृष्णा, गौरव – विभा, अक्षय – गरिमा</p>
+    </div>
+    <div class="group">
+      <h3>ननिहाल पक्ष</h3>
+      <p>श्रीमती कलावती रतन किशोर जी<br>गोविन्द – रमा, गोपाल – रचना, सरोज – अनिल जी, सुनीता – विजय जी, हर्षित, जाह्नवी, सिद्धार्थ, मनार्थ, चिरायु और तन्मय</p>
+    </div>
+    <div class="group">
+      <h3>बाल मनुहार</h3>
+      <p>अराध्या, रियार्थ, प्रिशा, ऋषिक, अनुषा</p>
+    </div>
+  </section>
+
+  
+
+  <footer>
+    <img class="ganesh" src="assets/ganesh.png" alt="">
+    <p>प्रेषक</p>
+    <h2>डा. हरिचरण चतुर्वेदी<br>गोविन्द – इन्द्रा चतुर्वेदी<br>गिरधारी – भारती चतुर्वेदी<br>डा. आशुतोष – डा. आद्या चतुर्वेदी</h2>
+    <p style="margin-top:10px">89-92, सुभाष कॉलोनी, शास्त्री नगर, जयपुर</p>
+    <p class="fon"><a href="tel:+919829266031">9829266031</a> · <a href="tel:+919414203422">9414203422</a><br><a href="tel:+918279209161">8279209161</a> · <a href="tel:+919829235432">9829235432</a></p>
+  </footer>
+</div>
+
+<div class="box" id="box" role="dialog" aria-modal="true" aria-label="फोटो">
+  <button class="x" id="box-x" aria-label="बंद करें" style="display:none">×</button>
+  <img id="box-img" alt="" style="display:none">
+  <p id="box-cap"></p>
+  <div class="box-nav" style="display:none"><button id="box-prev">‹</button><button id="box-next">›</button></div>
+</div>
+
+<nav class="bar" aria-label="अनुभाग">
+  <a href="#invite">निमंत्रण</a><a href="#events">कार्यक्रम</a><a href="#venues">स्थल</a>
+  <button class="music" id="music" aria-label="संगीत चलाइए" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v10.2A3.5 3.5 0 1 0 11 17V8h6V4z"/></svg>
+    <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+</nav>
+
+<audio id="song" src="assets/song.mp3" loop preload="none"></audio>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* petals */
+  var COLORS=['#c02a72','#e0559a','#f0a23a','#f6c453','#d8324a','#fbe3ea'];
+  function petals(n){
+    if(reduce)return;
+    for(var i=0;i<n;i++){
+      var p=document.createElement('i');p.className='petal';
+      var dur=3.2+Math.random()*3.2;
+      p.style.left=(Math.random()*100)+'vw';
+      p.style.background=COLORS[i%COLORS.length];
+      p.style.setProperty('--dx',(Math.random()*160-80)+'px');
+      p.style.setProperty('--rot',(Math.random()*720-360)+'deg');
+      p.style.animationDuration=dur+'s';
+      p.style.animationDelay=(Math.random()*1.2)+'s';
+      document.body.appendChild(p);
+      (function(el,t){setTimeout(function(){el.remove()},t)})(p,(dur+1.4)*1000);
+    }
+  }
+
+  /* music: assets/song.mp3, falls back to a synthesized melody if the file is missing */
+  var song=$('song'),musicBtn=$('music'),playing=false,songOk=true,ctx,master,echo,timer,step=0,nextT=0,drone=[];
+  song.addEventListener('error',function(){songOk=false});
+  var SA=293.66, BEAT=0.62;
+  var TUNE=[[4,1],[2,1],[0,1],[2,1],[4,1],[7,1],[4,2],[7,1],[9,1],[12,1],[9,1],[7,1],[4,1],[2,2],
+            [4,1],[7,1],[9,1],[12,1],[14,1],[12,1],[9,1],[7,1],[4,1],[2,1],[0,1],[-3,1],[0,3],[null,1]];
+  function ensureCtx(){
+    var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return false;
+    if(!ctx){
+      ctx=new AC();master=ctx.createGain();master.gain.value=.5;master.connect(ctx.destination);
+      echo=ctx.createDelay();echo.delayTime.value=BEAT*.75;
+      var fb=ctx.createGain();fb.gain.value=.28;var eg=ctx.createGain();eg.gain.value=.3;
+      echo.connect(fb);fb.connect(echo);echo.connect(eg);eg.connect(master);
+    }
+    ctx.resume();return true;
+  }
+  function pluck(f,t,len,vol){
+    var o=ctx.createOscillator(),o2=ctx.createOscillator(),g=ctx.createGain();
+    o.type='triangle';o2.type='sine';o.frequency.value=f;o2.frequency.value=f*2.001;
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol||.34,t+.012);
+    g.gain.exponentialRampToValueAtTime(.001,t+Math.max(1.1,len*BEAT+.8));
+    o.connect(g);o2.connect(g);g.connect(master);g.connect(echo);
+    o.start(t);o2.start(t);o.stop(t+3);o2.stop(t+3);
+  }
+  function droneOn(){
+    if(drone.length)return;
+    [SA/2,SA*.75,SA].forEach(function(f,i){
+      var o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;
+      g.gain.value=0;g.gain.linearRampToValueAtTime(i==1?.05:.07,ctx.currentTime+2);
+      o.connect(g);g.connect(master);o.start();drone.push([o,g]);
+    });
+  }
+  function droneOff(){
+    drone.forEach(function(d){try{d[1].gain.linearRampToValueAtTime(0,ctx.currentTime+.4);d[0].stop(ctx.currentTime+.5)}catch(e){}});
+    drone=[];
+  }
+  function synthStart(){
+    if(!ensureCtx())return false;
+    droneOn();step=0;nextT=ctx.currentTime+.4;clearInterval(timer);
+    timer=setInterval(function(){
+      while(nextT<ctx.currentTime+.6){
+        var n=TUNE[step%TUNE.length];
+        if(n[0]!==null)pluck(SA*Math.pow(2,n[0]/12),nextT,n[1]);
+        nextT+=n[1]*BEAT;step++;
+      }
+    },150);
+    return true;
+  }
+  function synthStop(){clearInterval(timer);if(ctx)droneOff()}
+  function setUI(on){playing=on;musicBtn.classList.toggle('on',on);musicBtn.setAttribute('aria-pressed',on);
+    musicBtn.setAttribute('aria-label',on?'संगीत रोकिए':'संगीत चलाइए')}
+  function musicOn(){
+    if(songOk){
+      var pr;try{pr=song.play()}catch(e){}
+      if(pr&&pr.then){pr.then(function(){setUI(true)}).catch(function(){songOk=false;if(synthStart())setUI(true)})}
+      else{songOk=false;if(synthStart())setUI(true)}
+    }else if(synthStart())setUI(true);
+  }
+  function musicOff(){try{song.pause()}catch(e){} synthStop();setUI(false)}
+  musicBtn.addEventListener('click',function(){playing?musicOff():musicOn()});
+  document.addEventListener('visibilitychange',function(){if(document.hidden&&playing)musicOff()});
+
+  /* gate */
+  var gate=$('gate'),opened=false;
+  function openGate(){
+    if(opened)return;opened=true;
+    gate.classList.add('open');
+    document.documentElement.classList.remove('locked');
+    document.body.classList.add('opened');
+    window.scrollTo(0,0);
+    musicOn();petals(36);
+    setTimeout(autoStart,3500);
+    setTimeout(function(){gate.remove()},reduce?500:1700);
+  }
+  /* gentle auto-scroll to the programme */
+  var auto={on:false,stopped:false,y:0,last:0,raf:0};
+  function autoStop(){
+    if(auto.stopped)return;auto.stopped=true;auto.on=false;cancelAnimationFrame(auto.raf);
+    document.documentElement.style.scrollBehavior='';
+    ['touchstart','wheel','mousedown','keydown'].forEach(function(t){window.removeEventListener(t,autoStop,true)});
+  }
+  function autoStep(ts){
+    if(!auto.on)return;
+    var target=$('events').getBoundingClientRect().top+window.scrollY-64;
+    if(Math.abs(window.scrollY-auto.y)>4){autoStop();return}
+    var dt=auto.last?Math.min(ts-auto.last,60):16;auto.last=ts;
+    var left=target-auto.y;
+    if(left<=1){autoStop();return}
+    var speed=60*Math.min(1,Math.max(.25,left/160));
+    auto.y=Math.min(target,auto.y+speed*dt/1000);
+    window.scrollTo(0,auto.y);
+    auto.raf=requestAnimationFrame(autoStep);
+  }
+  function autoStart(){
+    if(reduce||auto.stopped||auto.on)return;
+    ['touchstart','wheel','mousedown','keydown'].forEach(function(t){window.addEventListener(t,autoStop,{capture:true,passive:true})});
+    document.documentElement.style.scrollBehavior='auto';
+    auto.on=true;auto.y=window.scrollY;auto.last=0;auto.raf=requestAnimationFrame(autoStep);
+  }
+  document.addEventListener('visibilitychange',function(){if(document.hidden)autoStop()});
+  $('open').addEventListener('click',openGate);
+
+  /* blessings */
+  var blessed=0,THANKS=['आपके आशीर्वाद के लिए हृदय से आभार!','आपका स्नेह हमारे लिए अनमोल है।','बहुत-बहुत धन्यवाद! आशीर्वाद बनाए रखिए।'];
+  function bless(){petals(26);$('bless-note').textContent=THANKS[blessed++%THANKS.length]}
+  $('bless').addEventListener('click',bless);$('photo').addEventListener('click',bless);
+
+  /* countdown to 30 Jan 2027 (IST) */
+  var T0=Date.parse('2027-01-30T00:00:00+05:30'),T1=Date.parse('2027-01-31T00:00:00+05:30');
+  function tick(){
+    var now=Date.now(),l=T0-now;
+    if(l>0){
+      $('g-d').textContent=Math.floor(l/864e5);$('g-h').textContent=Math.floor(l%864e5/36e5);
+      $('g-m').textContent=Math.floor(l%36e5/6e4);$('g-s').textContent=Math.floor(l%6e4/1e3);
+    }else{
+      $('ginti').style.display='none';
+      $('ginti-note').textContent=now<T1?'आज विवाह का दिन है। पधारिए!':'आपके आशीर्वाद के लिए हृदय से आभार।';
+      $('ginti-note').style.fontSize='20px';
+    }
+  }
+  tick();setInterval(tick,1000);
+
+  /* ceremonies */
+  var JP='होटल जयपुर अशोक, कलेक्ट्री के पास, बनीपार्क, जयपुर';
+  var KOTA='पण्डित आशाधर बघेरवाल मांगलिक भवन, खड़े गणेश जी रोड, विनोबा भावे नगर, कोटा';
+  var EV=[
+    {n:'गणपति स्थापना',d:'बुधवार, 27 जनवरी',t:'प्रातः 8.15 बजे',s:'20270127T081500',e:'20270127T101500',w:'निवास स्थान',
+     about:'सबसे पहले श्री गणेश जी की स्थापना होती है, ताकि सभी मांगलिक कार्य निर्विघ्न संपन्न हों।'},
+    {n:'भात एवं यज्ञोपवीत संस्कार',d:'शुक्रवार, 29 जनवरी',t:'दोपहर 12.15 बजे से',s:'20270129T121500',e:'20270129T161500',w:'अस्थाई आवास, '+JP.split(',')[0],loc:JP,
+     about:'भात की रस्म और यज्ञोपवीत संस्कार के साथ विवाह की मांगलिक रस्में आगे बढ़ती हैं।'},
+    {n:'निकासी',d:'शुक्रवार, 29 जनवरी',t:'सायं 5.15 बजे',s:'20270129T171500',e:'20270129T191500',w:'अस्थाई आवास, '+JP.split(',')[0],loc:JP,
+     about:'वर निकासी की रस्म के साथ परिवार और स्नेहीजन उसे विवाह के लिए विदा करते हैं।'},
+    {n:'बारात प्रस्थान',d:'शनिवार, 30 जनवरी',t:'प्रातः 7.15 बजे',s:'20270130T071500',e:'20270130T101500',w:'अस्थाई आवास से कोटा के लिए',loc:JP,
+     about:'बारात अस्थाई आवास से पण्डित आशाधर बघेरवाल मांगलिक भवन, खड़े गणेश जी रोड, विनोबा भावे नगर, कोटा के लिए प्रस्थान करेगी।'},
+    {n:'पाणिग्रहण संस्कार',d:'शनिवार, 30 जनवरी',t:'मध्य रात्रि',s:'20270130T230000',e:'20270130T235900',w:'पण्डित आशाधर बघेरवाल मांगलिक भवन, कोटा',loc:KOTA,
+     about:'शुभ लग्न में पवित्र अग्नि के साक्ष्य में पाणिग्रहण संस्कार संपन्न होगा।'},
+    {n:'महिला संगीत',d:'सोमवार, 1 फरवरी',t:'सायं 4 बजे से',s:'20270201T160000',e:'20270201T190000',w:'अस्थाई आवास, '+JP.split(',')[0],loc:JP,
+     about:'परिवार की महिलाओं के गीतों और नृत्य से सजी एक मधुर शाम।'},
+    {n:'आशीर्वाद समारोह',d:'सोमवार, 1 फरवरी',t:'रात्रि 7 बजे से',s:'20270201T190000',e:'20270201T230000',w:JP,loc:JP,
+     about:'नव-दंपति को आशीर्वाद देने और स्नेहभोज के लिए अवश्य पधारिए।'}
+  ];
+  function ist(s){return Date.parse(s.slice(0,4)+'-'+s.slice(4,6)+'-'+s.slice(6,8)+'T'+(s.length>8?s.slice(9,11)+':'+s.slice(11,13):'00:00')+':00+05:30')}
+  var rail=$('rail'),dots=$('dots'),nextIdx=-1,now0=Date.now();
+  EV.forEach(function(ev,i){ if(nextIdx<0&&ist(ev.e)>now0)nextIdx=i });
+  EV.forEach(function(ev,i){
+    var cal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(ev.n+' | जयकांत संग गुंजन, शुभ विवाह')
+      +'&dates='+ev.s+'/'+ev.e+'&ctz=Asia/Kolkata'+(ev.loc?'&location='+encodeURIComponent(ev.loc):'');
+    var c=document.createElement('div');c.className='card'+(i===nextIdx?' next':'');
+    c.innerHTML='<div class="card-in">'
+      +'<div class="face front">'+(i===nextIdx?'<span class="badge">अगला कार्यक्रम</span>':'')
+      +'<p class="kram">'+(i+1)+' / '+EV.length+'</p><h3>'+ev.n+'</h3><p class="kab">'+ev.d+'</p><p class="samay">'+ev.t+'</p>'
+      +(ev.w?'<p class="kahan">'+ev.w+'</p>':'')
+      +'</div>'
+      +'<div class="face back" aria-hidden="true"><h3>'+ev.n+'</h3><p>'+ev.about+'</p>'
+      +'<a class="btn" href="'+cal+'" target="_blank" rel="noopener" tabindex="-1">कैलेंडर में जोड़ें</a>'
+      +'<button class="flip" type="button" tabindex="-1">वापस</button></div></div>';
+    if(!rail.children[i])rail.appendChild(c);
+    dots.appendChild(document.createElement('i'));
+  });
+  rail.addEventListener('click',function(e){
+    if(e.target.closest('a'))return;
+    var c=e.target.closest('.card');if(!c)return;
+    var f=c.classList.toggle('flipped');
+    c.querySelector('.front').setAttribute('aria-hidden',f);c.querySelector('.back').setAttribute('aria-hidden',!f);
+    c.querySelectorAll('.front button').forEach(function(b){b.tabIndex=f?-1:0});
+    c.querySelectorAll('.back a,.back button').forEach(function(b){b.tabIndex=f?0:-1});
+  });
+  var cards=[].slice.call(rail.children),cur=0;
+  function go(i,smooth){
+    i=Math.max(0,Math.min(cards.length-1,i));
+    rail.scrollTo({left:cards[i].offsetLeft-(rail.clientWidth-cards[i].clientWidth)/2,behavior:smooth&&!reduce?'smooth':'auto'});
+  }
+  function mark(){
+    var mid=rail.scrollLeft+rail.clientWidth/2,best=0,bd=1e9;
+    cards.forEach(function(c,i){var d=Math.abs(c.offsetLeft+c.clientWidth/2-mid);if(d<bd){bd=d;best=i}});
+    cur=best;[].forEach.call(dots.children,function(d,i){d.classList.toggle('on',i===best)});
+    $('prev').disabled=best===0;$('nextb').disabled=best===cards.length-1;
+  }
+  rail.addEventListener('scroll',function(){requestAnimationFrame(mark)});
+  $('prev').addEventListener('click',function(){go(cur-1,true)});
+  $('nextb').addEventListener('click',function(){go(cur+1,true)});
+  rail.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(cur+1,true);if(e.key==='ArrowLeft')go(cur-1,true)});
+  mark();
+
+  /* venue tabs */
+  var tabs=[$('t1'),$('t2')],panes=[$('v1'),$('v2')];
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){
+    tabs.forEach(function(x,j){x.setAttribute('aria-selected',j===i);panes[j].hidden=j!==i});
+  })});
+
+  /* nav highlight */
+  var links=[].slice.call(document.querySelectorAll('.bar a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function spy(){
+    var mid=window.innerHeight*.45,on=-1;
+    secs.forEach(function(s,i){if(s.getBoundingClientRect().top<=mid)on=i});
+    links.forEach(function(a,i){a.classList.toggle('on',i===on)});
+  }
+  window.addEventListener('scroll',function(){requestAnimationFrame(spy)},{passive:true});spy();
+
+  /* RSVP via WhatsApp */
+  var WA='919829266031',form=$('form'),wa=$('wa'),nameI=$('f-name'),count=2;
+  function build(){
+    var come=form.querySelector('input[name=come]:checked').value,yes=come.indexOf('हाँ')===0;
+    $('yes-only').style.display=yes?'grid':'none';
+    var L=['🙏 शुभ विवाह: जयकांत संग गुंजन','नाम: '+nameI.value.trim(),'पधारना: '+come];
+    if(yes){
+      L.push('संख्या: '+count);
+      var k=[].map.call(form.querySelectorAll('input[name=fn]:checked'),function(c){return c.value});
+      if(k.length)L.push('कार्यक्रम: '+k.join('; '));
+    }
+    var m=$('f-msg').value.trim();if(m)L.push('संदेश: '+m);
+    wa.href='https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n'));
+  }
+  function setCount(n){count=Math.max(1,Math.min(20,n));$('count').textContent=count;build()}
+  $('minus').addEventListener('click',function(){setCount(count-1)});
+  $('plus').addEventListener('click',function(){setCount(count+1)});
+  form.addEventListener('input',function(){$('err').textContent='';build()});
+  form.addEventListener('submit',function(e){e.preventDefault()});
+  wa.addEventListener('click',function(e){
+    if(!nameI.value.trim()){e.preventDefault();$('err').textContent='पहले अपना नाम लिखिए।';nameI.focus();return}
+    build();petals(18);
+  });
+  build();
+})();
+</script>
+</body>
+</html>
